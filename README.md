@@ -1,0 +1,1 @@
+A simple Spring Boot REST API demonstrating dependency injection, enum handling, and JSON responses.
